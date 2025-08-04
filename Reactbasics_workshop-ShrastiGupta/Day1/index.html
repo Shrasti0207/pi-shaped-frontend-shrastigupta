@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrasti Gupta | Creative Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="icon" href="https://img.icons8.com/?size=100&id=59861&format=png" type="image/png">
+  <meta name="description" content="Shrasti Gupta's creative and interactive frontend developer portfolio. Showcasing projects, skills, and contact information with style and modern design.">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <div class="logo">Shrasti<span class="dot">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="toggleMode" class="mode-toggle" title="Toggle Theme"><i class="ri-moon-line"></i></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container hero">
+        <div class="hero-text">
+          <h1>Hi 👋 I'm <span>Shrasti Gupta</span></h1>
+          <p>A <strong>creative frontend developer</strong> passionate about beautiful, interactive, and accessible web experiences.</p>
+          <div style="margin-top: 1.5rem;">
+            <a href="#projects" class="btn filled">🚀 Explore My Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2>👩‍💻 About Me</h2>
+          <p>I'm Shrasti, a frontend developer who loves creating vibrant user interfaces. With a keen eye for design and a deep love for clean code, I transform ideas into polished, responsive websites.</p>
+          <button id="calcExpBtn" class="btn outlined">🎯 Calculate Experience</button>
+          <p id="expResult" class="highlight"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">📂 Featured Projects</h2>
+        <div id="projectList" class="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">📬 Get In Touch</h2>
+        <p class="intro">Have a project in mind or just want to say hello? Let’s talk!</p>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn filled">📨 Send Message</button>
+        </form>
+        <p id="formMessage" class="highlight"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>&copy; 2025 Shrasti Gupta. Crafted with 💖 in HTML, CSS & JS</p>
+      <div class="socials">
+        <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+        <a href="#" title="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+        <a href="#" title="Twitter"><i class="ri-twitter-line"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

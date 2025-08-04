@@ -1,0 +1,226 @@
+/* styles.css - Full-Fledged Colorful Portfolio */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --clr-bg-light: #fef6e4;
+  --clr-bg-dark: #001e1d;
+  --clr-accent: #ff8906;
+  --clr-primary: #3da9fc;
+  --clr-secondary: #f25f4c;
+  --clr-text-light: #0f0f0f;
+  --clr-text-dark: #ffffff;
+  --clr-card: #fffffe;
+  --clr-border: #e0e0e0;
+  --shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--clr-bg-light);
+  color: var(--clr-text-light);
+  transition: all 0.3s ease;
+  scroll-behavior: smooth;
+}
+
+body.dark {
+  background: var(--clr-bg-dark);
+  color: var(--clr-text-dark);
+}
+
+header {
+  background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent));
+  color: #fff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a, .nav-links button {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links button:hover {
+  color: var(--clr-secondary);
+}
+
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--clr-accent);
+}
+
+.intro {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 1rem auto;
+  color: var(--clr-text-light);
+}
+
+body.dark .intro {
+  color: var(--clr-text-dark);
+}
+
+.btn {
+  background: var(--clr-secondary);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 1rem;
+}
+
+.btn:hover {
+  background: #d94b3b;
+}
+
+.highlight {
+  margin-top: 1.2rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--clr-primary);
+}
+
+/* Project Grid */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: var(--clr-card);
+  border: 2px solid var(--clr-border);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+  text-align: left;
+}
+
+body.dark .project-card {
+  background: #0e2c2b;
+  color: var(--clr-text-dark);
+  border-color: #1e4f4e;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: var(--clr-accent);
+}
+
+.project-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Contact */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 600px;
+  margin: 2rem auto 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--clr-primary);
+}
+
+body.dark .contact-form input,
+body.dark .contact-form textarea {
+  background: #1c2d2b;
+  color: var(--clr-text-dark);
+  border-color: #344e4c;
+}
+
+/* Footer */
+.footer {
+  padding: 2rem;
+  background: linear-gradient(to right, var(--clr-primary), var(--clr-accent));
+  color: white;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    padding: 3rem 1rem;
+  }
+
+  .project-card {
+    padding: 1.5rem;
+  }
+}
